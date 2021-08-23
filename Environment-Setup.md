@@ -1,6 +1,17 @@
 # Environment setup guide
 This document outlines the necessary steps to take if you wish to develop or run the application from the source code locally. If you see some of these steps to be out of date, please take care to make a PR to update this file.
 
+## ENV values substitution
+Setup the .env file in your local environment to be used for env vars substitution:
+```bash
+# Copy the sample config
+cp .env.default .env
+# Adjust it as needed. Most likely, defaults are allright
+vim .env
+```
+
+This is necessary to ensure that your local development version of the app points at the correct API. 
+
 ## Common dependencies
 In order to run any of the components of the application, one has to install the following software:
 1. ```docker (min version: v10.20.2)```
